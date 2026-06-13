@@ -1,0 +1,13 @@
+打包exe文件流程
+
+在CMD中输入以下命令确认python版本，如果没有python无法打包
+python --version
+
+输入以下命令安装依赖
+pip install -r requirements.txt
+
+输入以下命令切换到项目所在目录
+cd /d "E:\Games' trainers patchs backup\FH6-AUTO\fix\1.1.3\FH6Auto-main"
+
+输入以下命令完成打包，大约需要1-2分钟
+python -m PyInstaller -n FH6Auto -F -w main.py --icon=assets/icon.ico --add-data "images;images" --add-data "assets;assets"
